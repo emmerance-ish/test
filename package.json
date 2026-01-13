@@ -1,0 +1,17 @@
+{
+  "name": "testing-ishimwe",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "jest",
+    "test:mocha": "mocha",
+    "test:coverage": "nyc jest",
+    "test:coverage:mocha": "nyc mocha",
+    "test:coverage:all": "npm run test:coverage && npm run test:coverage:mocha",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "cypress:open": "cypress open"
+  }
+}
